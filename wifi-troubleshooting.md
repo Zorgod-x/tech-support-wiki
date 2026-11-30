@@ -19,3 +19,13 @@ Common Wi-Fi issues and how to fix them.
 
 1. Check if other devices can access the internet
 2. Run these commands (Windows):
+ipconfig /release
+ipconfig /renew
+ipconfig /flushdns
+3. Restart the router
+4. Temporarily set DNS to 8.8.8.8
+
+## When to Escalate
+- Multiple devices lose internet after router restart
+- Same problem on both Wi-Fi and Ethernet
+- ISP outage confirmed
